@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulsoComercial - Gerentes</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Barra superior -->
+        <header class="top-bar">
+            <div class="left-header">
+                <a href="index.html" class="menu-icon" title="Volver a Inicio">&#9776;</a>
+                <span class="brand-title">Pulso Comercial</span>
+            </div>
+            <div class="right-icons">
+                <a href="index.html" class="icon-btn" title="Perfil">&#128100;</a>
+                <span class="icon-btn" title="Notificaciones">&#128276;</span>
+            </div>
+        </header>
+
+        <!-- Contenido principal -->
+        <main class="main-content">
+            <h2 class="greeting">Hola Deivis</h2>
+
+            <!-- Sección Stocks disponibles -->
+            <section class="section-block">
+                <h3>Stocks disponibles</h3>
+                <div class="stocks-row">
+                    <div class="stock-card"></div>
+                    <div class="stock-card"></div>
+                    <div class="stock-card"></div>
+                    <div class="stock-card"></div>
+                    <button class="arrow-circle" aria-label="Siguiente">&gt;</button>
+                </div>
+            </section>
+
+            <!-- Sección inferior dividida en 2 columnas -->
+            <section class="split-section">
+                <!-- Columna izquierda: Situación del cliente -->
+                <div class="left-column">
+                    <h3>Situación del cliente</h3>
+                    
+                    <div class="input-group">
+                        <label for="precio">Precio establecido</label>
+                        <div class="select-wrapper">
+                            <input type="text" id="precio" readonly>
+                            <span class="spin-arrows">&#9652;<br>&#9662;</span>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="ubicacion">Ubicación / localización</label>
+                        <div class="select-wrapper">
+                            <input type="text" id="ubicacion" readonly>
+                            <span class="spin-arrows">&#9652;<br>&#9662;</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna derecha: Asistente de IA -->
+                <div class="right-column">
+                    <div class="ia-box-tall">
+                        <h3>Asistente de IA</h3>
+                        <p>Recomendación de mejor stock a comprar</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Navegación inferior -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item">Inicio</a>
+            <span class="divider">|</span>
+            <a href="gerentes.html" class="nav-item active">Compras</a>
+            <span class="divider">|</span>
+            <a href="index.html" class="nav-item">Saldo</a>
+        </nav>
+    </div>
+</body>
+</html>
